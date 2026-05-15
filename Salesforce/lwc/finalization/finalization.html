@@ -1,0 +1,79 @@
+<template>
+    <div class="finalization-container">
+        <!-- Header -->
+        <div class="section-header">
+            <h2 class="section-title">Finalization</h2>
+        </div>
+
+        <!-- Contributors & Status Section -->
+        <div class="subsection">
+            <h3 class="subsection-title">Contributors &amp; Status</h3>
+
+            <div class="custom-table">
+                <div class="table-header-row">
+                    <div class="th col-section">SECTION</div>
+                    <div class="th col-contributors">CONTRIBUTORS</div>
+                    <div class="th col-status">STATUS</div>
+                </div>
+
+                <template for:each={contributorRows} for:item="row">
+                    <div class="table-body-row" key={row.id}>
+                        <div class="td col-section">{row.section}</div>
+                        <div class="td col-contributors">
+                            <template lwc:if={row.contributors}>
+                                {row.contributors}
+                            </template>
+                            <template lwc:else>
+                                <span class="empty-dash">&mdash;</span>
+                            </template>
+                        </div>
+                        <div class="td col-status">
+                            <span class={row.statusClass}>
+                                <span class="status-dot"></span>
+                                {row.status}
+                            </span>
+                        </div>
+                    </div>
+                </template>
+            </div>
+        </div>
+
+        <!-- Mediation Section -->
+        <div class="subsection mediation-section">
+            <div class="mediation-header">
+                <h3 class="subsection-title">Mediation</h3>
+                <button class="btn btn-primary" onclick={handleScheduleMediation}>
+                    Schedule Mediation Meeting
+                </button>
+            </div>
+
+            <div class="custom-table mediation-table">
+                <div class="table-header-row">
+                    <div class="th col-datetime">DATE/TIME OF MEETING</div>
+                    <div class="th col-attendees">ATTENDEES</div>
+                    <div class="th col-comments">COMMENTS</div>
+                </div>
+
+                <template lwc:if={hasMediationMeetings}>
+                    <template for:each={mediationMeetings} for:item="meeting">
+                        <div class="table-body-row" key={meeting.id}>
+                            <div class="td col-datetime">{meeting.dateTime}</div>
+                            <div class="td col-attendees">{meeting.attendees}</div>
+                            <div class="td col-comments">{meeting.comments}</div>
+                        </div>
+                    </template>
+                </template>
+                <template lwc:else>
+                    <div class="empty-state">No mediation meetings scheduled</div>
+                </template>
+            </div>
+        </div>
+
+        <!-- Finalize Footer -->
+        <div class="finalize-footer">
+            <button class="btn btn-primary" onclick={handleFinalize}>
+                Finalize
+            </button>
+        </div>
+    </div>
+</template>

@@ -1,0 +1,168 @@
+.finalization-container {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    padding: 1.25rem 1.5rem;
+    font-family: 'Salesforce Sans', Arial, sans-serif;
+    color: #2b2826;
+}
+
+.section-header {
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 0.75rem;
+    margin-bottom: 1.25rem;
+}
+
+.section-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.subsection {
+    margin-bottom: 1.75rem;
+}
+
+.subsection-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin: 0 0 0.75rem 0;
+}
+
+/* Table styling */
+.custom-table {
+    width: 100%;
+    border-top: 1px solid #e5e5e5;
+}
+
+.table-header-row,
+.table-body-row {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr;
+    align-items: center;
+    padding: 0.75rem 0.5rem;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.table-header-row {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    color: #706e6b;
+    text-transform: uppercase;
+    background-color: #fafaf9;
+}
+
+.table-body-row {
+    font-size: 0.8125rem;
+    color: #2b2826;
+}
+
+.th,
+.td {
+    padding: 0 0.5rem;
+}
+
+.empty-dash {
+    color: #706e6b;
+}
+
+/* Status pills */
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.8125rem;
+    line-height: 1;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 1px solid currentColor;
+    background-color: transparent;
+}
+
+.status-in-progress {
+    color: #e6a100;
+}
+
+.status-in-progress .status-dot {
+    background-color: #ffb75d;
+    border-color: #e6a100;
+}
+
+.status-not-started {
+    color: #706e6b;
+}
+
+.status-not-started .status-dot {
+    background-color: transparent;
+    border-color: #b0adab;
+}
+
+.status-completed {
+    color: #2e844a;
+}
+
+.status-completed .status-dot {
+    background-color: #2e844a;
+    border-color: #2e844a;
+}
+
+/* Mediation */
+.mediation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.mediation-table .table-header-row,
+.mediation-table .table-body-row {
+    grid-template-columns: 1.5fr 2fr 2fr;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 1.5rem;
+    color: #706e6b;
+    font-size: 0.8125rem;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* Footer */
+.finalize-footer {
+    display: flex;
+    justify-content: flex-end;
+    border-top: 1px solid #e5e5e5;
+    padding-top: 1rem;
+    margin-top: 1rem;
+}
+
+/* Buttons */
+.btn {
+    border: none;
+    border-radius: 999px;
+    padding: 0.5rem 1.25rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn-primary {
+    background-color: #1e6b3a;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #185730;
+}
+
+.btn-primary:focus {
+    outline: 2px solid #1e6b3a;
+    outline-offset: 2px;
+}
